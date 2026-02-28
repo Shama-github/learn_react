@@ -1,0 +1,15 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "Welcome to the Blog",
+      "body": "This is your first blog post. You can edit or delete it."
+    },
+    {
+      "id": 2,
+      "title": "React is Awesome",
+      "body": "React makes building UIs so much easier!"
+    }
+  ]
+}
+
